@@ -1,7 +1,5 @@
 # Grid Bot
 
-:link: Visit [Psyll.com](https://psyll.com/en) for best Trading Bots
-
 ![Grid Bot header](images/header.jpg)
 
 ## Overview
